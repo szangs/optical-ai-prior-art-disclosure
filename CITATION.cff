@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reference this technical disclosure as prior art, please cite it as below."
+title: "Defensive Technical Disclosure: Three-Dimensional All-Optical AI Inference Architectures in Monolithic Fused Silica and Dynamic Single Crystals"
+authors:
+  - family-names: "Zangs"
+    given-names: "Stefan"
+date-released: 2026-12-14
+license: "CC0-1.0"
+keywords:
+  - optical computing
+  - photonic neural network
+  - ray cascading
+  - VCSEL
+  - polarization routing
+  - femtosecond laser direct writing
+  - acousto-optic Bragg diffraction
+  - prior art
+  - defensive publication
